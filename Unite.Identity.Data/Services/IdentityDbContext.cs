@@ -34,6 +34,8 @@ public class IdentityDbContext : DbContext
     {
         base.OnModelCreating(modelBuilder);
 
+        modelBuilder.UseOpenIddict();
+
         modelBuilder.ApplyConfiguration(new Mappers.ProviderMapper());
         modelBuilder.ApplyConfiguration(new Mappers.Enums.PermissionMapper());
         modelBuilder.ApplyConfiguration(new Mappers.UserMapper());
